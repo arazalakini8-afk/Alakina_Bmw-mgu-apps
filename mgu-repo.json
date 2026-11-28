@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "alakina_bmw",
+      "kind": "app",
+      "path": "apps/alakina_bmw",
+      "build": "unit",
+      "mguHmi": ["ID7"]
+    }
+  ]
+}
