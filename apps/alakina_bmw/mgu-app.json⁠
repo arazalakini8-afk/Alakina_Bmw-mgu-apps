@@ -1,0 +1,7 @@
+{
+  "mguHmi": ["ID7"],
+  "tree": "package",
+  "modules": [
+    "modules/app.js"
+  ]
+}
