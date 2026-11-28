@@ -1,0 +1,14 @@
+{
+  "uiDescriptions": [
+    {
+      "hmi": "ID7",
+      "icon": "icon.png"
+    }
+  ],
+  "entryPoints": [
+    {
+      "icon": "icon.png",
+      "private": false
+    }
+  ]
+}
